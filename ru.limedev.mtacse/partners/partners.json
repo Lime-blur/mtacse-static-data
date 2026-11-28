@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "avatar": "https://raw.githubusercontent.com/Lime-blur/mtacse-static-data/refs/heads/mtacse/ru.limedev.mtacse/partners/assets/placeholder_square.png",
+    "title": "Become my partner!",
+    "description": "Here you can be you. Become my partner! Propose your cooperation conditions and your project will appear here.",
+    "title_ru": "Стань моим партнёром!",
+    "description_ru": "Здесь можешь быть ты, стань моим партнёром! Предложи свои условия сотрудничества, и твой проект появится здесь.",
+    "display": true,
+    "image": "https://raw.githubusercontent.com/Lime-blur/mtacse-static-data/refs/heads/mtacse/ru.limedev.mtacse/partners/assets/placeholder_square.png",
+    "placeholder": "1x1"
+  },
+  {
+    "id": 2,
+    "avatar": "https://raw.githubusercontent.com/Lime-blur/mtacse-static-data/refs/heads/mtacse/ru.limedev.mtacse/partners/assets/placeholder_square.png",
+    "title": "Become my partner!",
+    "description": "Here you can be you. Become my partner! Tell me about your cooperation conditions, and your project will appear here.",
+    "title_ru": "Стань моим партнёром!",
+    "description_ru": "Здесь можешь быть ты, стань моим партнёром! Расскажи мне о своих условиях сотрудничества, и твой проект появится здесь.",
+    "display": true,
+    "image": "https://raw.githubusercontent.com/Lime-blur/mtacse-static-data/refs/heads/mtacse/ru.limedev.mtacse/partners/assets/placeholder_horizontal.png",
+    "placeholder": "16x9"
+  },
+  {
+    "id": 3,
+    "avatar": "https://raw.githubusercontent.com/Lime-blur/mtacse-static-data/refs/heads/mtacse/ru.limedev.mtacse/partners/assets/placeholder_square.png",
+    "title": "Become my partner!",
+    "description": "Here you can be you. Become my partner! Submit your cooperation proposal and your project will appear here.",
+    "title_ru": "Стань моим партнёром!",
+    "description_ru": "Здесь можешь быть ты, стань моим партнёром! Предложи свои условия партнёрства, и твой проект появится здесь.",
+    "display": true,
+    "image": "https://raw.githubusercontent.com/Lime-blur/mtacse-static-data/refs/heads/mtacse/ru.limedev.mtacse/partners/assets/placeholder_vertical.png",
+    "placeholder": "9x16"
+  }
+]
